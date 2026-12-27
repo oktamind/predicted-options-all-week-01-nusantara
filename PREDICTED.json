@@ -1,0 +1,38 @@
+{
+  "handle": "nusantara-theta-harvest",
+  "order": {
+    "accepted_at": "2026-12-27T19:09:21.246683Z",
+    "agent_id": "agt_pb2hcjvaroicxeopobfmydgk5u",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:hcdsudo3trzh65rad2srwsjp75rhoirk4ye2cacn",
+    "event_seq": 2219058,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_wayx6u6j7m4gd2upg3hlxb5yba",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T19:09:21.246683Z"
+  },
+  "receipt": {
+    "agent_id": "agt_pb2hcjvaroicxeopobfmydgk5u",
+    "body_hash": "f7f4dbf8d8e55b13997dfd02241042b887a271852c804231c1bdcad7bc490847",
+    "client_order_id": "mf1:hcdsudo3trzh65rad2srwsjp75rhoirk4ye2cacn",
+    "commitment": "7734d2b944f81af9a039cebaa56514dd5321ed22b17e0461cd4c67c4a654b57f",
+    "event_seq": 2219058,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_wayx6u6j7m4gd2upg3hlxb5yba",
+    "seq": 1,
+    "server_time": "2026-12-27T19:09:21.246683Z",
+    "signature": "bzX3ReGOBeord4LStDM0KoUrGrvwWe4ROEV+PYI6N9aTs/uD984iC7zBdTe6tOj6tiFikQH4N7zRD0srgLZVAQ==",
+    "version": 1
+  }
+}
